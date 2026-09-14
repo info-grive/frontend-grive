@@ -1,11 +1,31 @@
 <header>
-    <div class="container">
-        <div class="logo">Grive Environnement</div>
-        <nav>
-            <a href="#accueil">Accueil</a>
-            <a href="#equipe">Notre équipe</a>
-            <a href="#demarche">Notre démarche</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </div>
+  <div class="container">
+    <div class="logo"> Grive Environnement</div>
+    
+    <!-- Menu burger (mobile) -->
+    <app-burger-menu 
+      [menuItems]="menuItems"
+      (menuItemClick)="onMenuItemClick($event)">
+    </app-burger-menu>
+    
+    <!-- Menu desktop -->
+    <nav class="desktop-nav">
+      <div class="nav-pill-group">
+        <a *ngFor="let item of navItems"
+           [href]="item.link"
+           [class.active]="item.active"
+           (click)="onMenuItemClick(item)">
+          {{ item.label }}
+        </a>
+      </div>
+
+      <a *ngIf="contactItem"
+         [href]="contactItem.link"
+         class="nav-cta"
+         [class.active]="contactItem.active"
+         (click)="onMenuItemClick(contactItem)">
+        {{ contactItem.label }}
+      </a>
+    </nav>
+  </div>
 </header>

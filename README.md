@@ -57,3 +57,9 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+
+## adresse local du wordpress
+https://localhost/grive/wp-login.php?redirect_to=https%3A%2F%2Flocalhost%2Fgrive%2Fwp-admin%2F&reauth=1
+https://localhost/grive/wp-admin/
+https://localhost/grive/wp-content/plugins/wp-phpmyadmin-extension/lib/phpMyAdmin_UMD9a7NniWrqhSXcoYGypLu/index.php

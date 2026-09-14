@@ -1,0 +1,101 @@
+<main class="page-container" id="pole-paysage">
+  <div class="imageettexte pole-hero">
+    <img src="DC4A0297.webp" alt="naturaliste">
+    <div class="pole-hero-overlay"></div>
+    <div class="pole-hero-content">
+      <h1>Nos expertises paysagères &amp; patrimoniales</h1>
+    </div>
+  </div>
+
+
+  <section class="quotepays">
+        <blockquote class="quote">
+          <p>Le paysage est "une partie de territoire telle que perçue par les populations, dont le caractère résulte de l'action de facteurs naturels et/ou humains et de leurs interactions"</p>
+          <cite>— Convention européenne du Paysage, Florence, 20 octobre 2000</cite>
+        </blockquote>
+  </section>
+    <!-- Section carousel avec les 3 derniers articles -->
+  <section class="carousel-section">
+    <div class="carousel-container">
+      <div class="carousel-slide" [style.transform]="'translateX(-' + (currentSlide * 100) + '%)'">
+        <div class="slide-item"><img src="/impactEnvironnemental.webp" alt="Photonaturaliste"></div>
+        <div class="slide-item"><img src="/EtudesEnvironnementales.webp" alt="Sol"></div>
+        <div class="slide-item"><img src="/bureaudEtudeImpact.webp" alt="paysage"></div>
+        <div class="slide-item"><img src="/Etudedimpact.webp" alt="autre"></div>
+      </div>
+    </div>
+
+    <div class="carousel-dots">
+      <button
+        *ngFor="let dot of [0,1,2,3]; let i = index"
+        class="dot"
+        [class.active]="currentSlide === i"
+        (click)="goToSlide(i)"
+        [attr.aria-label]="'Aller à la slide ' + (i + 1)">
+      </button>
+    </div>
+  </section>
+
+
+                <br>
+  <section class="bloc-vert">
+    <!-- Contenu principal -->
+    <section class="content-section">
+      <div class="text-content">
+        <h2> Les diagnostics : des vecteurs de compréhension et d'analyse des risques paysagers et patrimoniaux</h2>
+
+        <p>
+              Ils permettent de vérifier la compatibilité d'un projet avec son territoire d'accueil potentiel et s'inscrivent dans une dynamique de compréhension et de prise en compte des contraintes et des potentialités.
+<br>
+ 
+
+Nous réalisons un état des lieux détaillé du paysage d’accueil du projet en analysant les composantes géomorphologiques, géographiques, humaines et patrimoniales et les interrelations qui existent entre ces composantes. Cette analyse s'appuie sur un travail multi-scalaire, cartographique, bibliographique et sur l'arpentage du paysage d'accueil du projet. L’idée est de qualifier le paysage, ses ambiances, ses rythmes et de comprendre ce qui fait son identité, mais aussi de relever les atouts et les risques vis-à-vis du projet.
+
+ <br>
+
+Cette étape de travail doit être comprise comme un outil de vigilance vis-à-vis du projet, aboutissant à l'identification de sensibilités paysagères et à la proposition de recommandations d'aménagement.
+        </p>
+      </div>
+    </section>
+  </section>
+        <div class="text-content2">
+        <h2>Insertion paysagère et accompagnement dans la conception de projet</h2>
+
+        <p>
+              La co-construction avec les différents acteurs du projet est au cœur de notre démarche, afin de maitriser l'évolution du paysage et de minimiser les incidences.
+
+ <br>
+
+Dans cette perspective, les recommandations servent de support de discussion pour trouver les solutions d’intégration les plus optimisées, en compatibilité avec les autres enjeux environnementaux identifiés (naturalistes, pédologiques, etc.) et les contraintes techniques initiales du projet. Nous pouvons ainsi intervenir sur l'implantation des usages voulus par le commanditaire, leur agencement, leur aspect esthétique et visuel, en fournissant des visuels adaptés à chaque demande.
+<br>
+Des échanges réguliers sont donc prévus pour conseiller le porteur de projet dans la conception de son projet, jusqu’à sa finalisation.
+
+ <br>
+
+Dans le cadre d'une étude environnementale, nous rédigeons les mesures ER-A et réalisons l'étude des impacts en nous appuyant notamment sur la comparaison de photomontages réalistes. Quelques exemples sont présentés ci-dessous.
+        </p>
+        <br>
+        </div>
+          <div
+          class="avant-apres-container"
+          (mousedown)="onSliderStart($event)"
+          (touchstart)="onSliderStart($event)">
+
+          <div class="avant-apres-image avant-apres-after">
+            <img src="/Plaine_du_courlis_Mesure2.webp" alt="Après aménagement">
+          </div>
+          <div
+            class="avant-apres-image avant-apres-before"
+            [style.clip-path]="'inset(0 ' + (100 - sliderPosition) + '% 0 0)'">
+            <img src="/DC4A1201-Panorama.webp" alt="Avant aménagement">
+          </div>
+
+          <span class="avant-apres-label label-before">Avant</span>
+          <span class="avant-apres-label label-after">Après</span>
+
+          <div class="avant-apres-slider-line" [style.left.%]="sliderPosition">
+            <div class="avant-apres-handle">↔</div>
+          </div>
+          </div>
+
+</main>

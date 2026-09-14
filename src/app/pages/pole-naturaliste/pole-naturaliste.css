@@ -1,0 +1,293 @@
+/* STYLES GÉNÉRAUX */
+body {
+  font-family: 'Ubuntu', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  color: #2c2c2c;
+  line-height: 1.6;
+  font-size: 1.2rem;
+
+  /* Fond vert en haut et blanc en bas qui s'adapte au défilement */
+  background: linear-gradient(to bottom, #7d9382 500px, #ffffff 500px);
+  background-attachment: local;
+}
+
+.page-container {
+  max-width: 100%;
+  margin: 0 auto;
+  padding-bottom: 0;
+  /* padding: 2rem; */
+}
+
+.imageettexte {
+  background-color: #7d9382;
+  padding: 0;
+  margin: 0;
+  height: 460px;
+  overflow: hidden;
+}
+
+.imageettexte img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  padding: 0;
+  margin: 0;
+}
+
+.nat-hero {
+  position: relative;
+}
+
+.nat-hero img {
+  position: absolute;
+  inset: 0;
+}
+
+.nat-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(125, 147, 130, 0.6);
+}
+
+.nat-hero-content {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+.nat-hero-content h1 {
+  font-size: 2.5rem;
+  color: #FFCC00;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.5rem;
+}
+.bloc-vert {
+  background-color: #7d9382;
+  color: #ffffff;
+  padding: 3rem 0;
+}
+
+.bloc-blancs {
+  background-color: #ffffff;
+  color: #2c2c2c;
+  padding: 4rem 2rem;
+}
+
+.bloc-blancs p {
+  color: #2c2c2c !important;
+}
+
+.bloc-blancs h3 {
+  color: #2d5016;
+}
+
+li{
+  text-align: left;
+}
+/* CONTENU TEXTUEL */
+.content-section {
+  max-width: 1100px;
+  margin: 0 auto 4rem;
+  padding: 0 2rem;
+}
+
+.bloc-blancs .content-section {
+  margin: 0 auto;
+}
+
+.text-content {
+  text-align: center;
+  line-height: 1.8;
+}
+
+.text-content h2 {
+  font-size: 1.3rem;
+  color: #ffffff;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  line-height: 1.5;
+}
+
+.text-content p {
+  margin-bottom: 1.5rem;
+  font-size: 1.05rem;
+  color: #2c2c2c;
+  text-align: justify;
+}
+
+.nat-intro {
+  color: #ffffff;
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 600;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* ÉTAPES CONNAÎTRE / COMPRENDRE / AGIR */
+.nat-step {
+  text-align: left;
+}
+
+.bloc-vert .nat-step h3 {
+  color: #FFCC00;
+}
+
+.bloc-vert .nat-step p {
+  color: #ffffff !important;
+}
+
+.bloc-blancs .nat-step h3 {
+  color: #2d5016;
+}
+
+.bloc-blancs .nat-step p {
+  color: #2c2c2c !important;
+}
+
+.nat-step h3 {
+  text-align: center;
+  font-size: 1.4rem;
+  margin-bottom: 1.5rem;
+}
+
+.nat-schema-image {
+  display: block;
+  width: calc(100% + 4rem);
+  max-width: calc(100% + 4rem);
+  height: auto;
+  margin: 1.5rem -2rem 0;
+  border-radius: 8px;
+}
+
+/* SECTION CAROUSEL / SLIDER */
+.carousel-section {
+  background-color: #ffffff;
+  padding: 3rem 0;
+}
+
+.carousel-container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  aspect-ratio: 1800 / 700;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.carousel-slide {
+  display: flex;
+  height: 100%;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slide-item {
+  min-width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #d4d4d0 0%, #e8e8e0 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #5a5a5a;
+  overflow: hidden;
+}
+
+.slide-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* DOTS CAROUSEL */
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid #4a7c59;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0;
+}
+
+.dot:hover {
+  background: #6b8e23;
+  border-color: #6b8e23;
+}
+
+.dot.active {
+  background: #4a7c59;
+  width: 32px;
+  border-radius: 6px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .imageettexte {
+    height: 420px;
+  }
+
+  .nat-hero-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .nat-intro {
+    font-size: 1.05rem;
+  }
+
+  .page-container {
+    padding: 1rem;
+  }
+
+  .page-header {
+    padding: 2rem 1rem 1rem;
+  }
+
+  .page-header h1 {
+    font-size: 2rem;
+  }
+
+  .content-section {
+    padding: 0 1rem;
+  }
+
+  .nat-step {
+    text-align: left;
+  }
+
+  .nat-step h3 {
+    font-size: 1.2rem;
+  }
+
+  .text-content p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-header h1 {
+    font-size: 1.7rem;
+  }
+
+  .nat-step h3 {
+    font-size: 1.1rem;
+  }
+}

@@ -1,0 +1,481 @@
+<!-- nos-prestations.html -->
+<main class="page-container" id="nos-prestations">
+  <!-- Section d'introduction -->
+  <section class="intro-section">
+    <h1>Nos prestations</h1>
+    <p class="intro-text">
+      Nous accompagnons les porteurs de projets dans l'analyse des enjeux environnementaux et territoriaux, de la conception jusqu'au suivi des projets. Nos équipes mobilisent des compétences complémentaires en écologie, hydrologie, agronomie, pédologie, paysage et géomatique.
+    </p>
+  </section>
+
+  <!-- SECTION 1 : NOS DOMAINES D'EXPERTISE -->
+  <section class="prest-wrap">
+    <h2>Nos domaines d'expertise</h2>
+
+    <div class="accordion">
+
+      <div class="accordion-item">
+        <button class="accordion-header" (click)="toggleDomaine(0)" [class.active]="openDomaine === 0">
+          Écologie – Habitats naturels, flore et faune
+          <span class="accordion-icon">{{ openDomaine === 0 ? '−' : '+' }}</span>
+        </button>
+        <div class="accordion-content" [class.open]="openDomaine === 0">
+          <p>
+            Nous caractérisons la flore, les habitats naturels et les espèces présentes afin d'identifier les sensibilités, les fonctionnalités écologiques et les enjeux associés aux projets.
+          </p>
+          <div class="tags-wrapper">
+          <div class="tags-block">
+            <h4>Nos interventions</h4>
+            <div class="tags">
+              <span class="tag">Caractérisation des habitats naturels</span>
+              <span class="tag">Inventaires floristiques</span>
+              <span class="tag">Délimitation des zones humides</span>
+              <span class="tag">Recherche d'espèces patrimoniales et protégées (avifaune, chiroptères, amphibiens, reptiles, insectes, mammifères)</span>
+              <span class="tag">Analyse des continuités et fonctionnalités écologiques</span>
+            </div>
+          </div>
+          <div class="tags-block">
+            <h4>Principaux livrables</h4>
+            <div class="tags tags-livrables">
+              <span class="tag tag-livrable">Études impact</span>
+              <span class="tag tag-livrable">Études écologiques</span>
+              <span class="tag tag-livrable">Rapport zones humides</span>
+              <span class="tag tag-livrable">Cartographies associées</span>
+              <span class="tag tag-livrable">Dossiers espèces protégées</span>
+              <span class="tag tag-livrable">Évaluation des incidences Natura 2000</span>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header" (click)="toggleDomaine(1)" [class.active]="openDomaine === 1">
+          Pédologie
+          <span class="accordion-icon">{{ openDomaine === 1 ? '−' : '+' }}</span>
+        </button>
+        <div class="accordion-content" [class.open]="openDomaine === 1">
+          <p>
+            Nous caractérisons les sols afin d'en comprendre les propriétés, les fonctionnalités et les sensibilités face aux projets d'aménagement.
+          </p>
+          <div class="tags-wrapper">
+          <div class="tags-block">
+            <h4>Nos interventions</h4>
+            <div class="tags">
+              <span class="tag">Caractérisation des sols</span>
+              <span class="tag">Analyse des impacts liés au terrassement et à l'artificialisation</span>
+            </div>
+          </div>
+          <div class="tags-block">
+            <h4>Principaux livrables</h4>
+            <div class="tags tags-livrables">
+              <span class="tag tag-livrable">Études impact</span>
+              <span class="tag tag-livrable">Études pédologiques</span>
+              <span class="tag tag-livrable">Diagnostics zones humides pédologiques</span>
+              <span class="tag tag-livrable">Profils pédologiques</span>
+              <span class="tag tag-livrable">Rapports d'analyse</span>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header" (click)="toggleDomaine(2)" [class.active]="openDomaine === 2">
+          Hydrologie & milieux aquatiques
+          <span class="accordion-icon">{{ openDomaine === 2 ? '−' : '+' }}</span>
+        </button>
+        <div class="accordion-content" [class.open]="openDomaine === 2">
+          <p>
+            Nous analysons le fonctionnement hydrologique des sites et les interactions entre projets, écoulements et milieux aquatiques.
+          </p>
+          <div class="tags-wrapper">
+          <div class="tags-block">
+            <h4>Nos interventions</h4>
+            <div class="tags">
+              <span class="tag">Analyse du fonctionnement hydrologique des sites</span>
+              <span class="tag">Études des écoulements et ruissellements</span>
+              <span class="tag">Gestion des eaux pluviales</span>
+              <span class="tag">Diagnostic des cours d'eau et milieux aquatiques</span>
+              <span class="tag">Définition de solutions de restauration hydraulique</span>
+            </div>
+          </div>
+          <div class="tags-block">
+            <h4>Principaux livrables</h4>
+            <div class="tags tags-livrables">
+              <span class="tag tag-livrable">Études impact</span>
+              <span class="tag tag-livrable">Études hydrologiques</span>
+              <span class="tag tag-livrable">Diagnostics hydrauliques</span>
+              <span class="tag tag-livrable">Dossiers Loi sur l'Eau</span>
+              <span class="tag tag-livrable">Notes techniques</span>
+              <span class="tag tag-livrable">Cartographies hydrologiques</span>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header" (click)="toggleDomaine(3)" [class.active]="openDomaine === 3">
+          Paysage & patrimoine
+          <span class="accordion-icon">{{ openDomaine === 3 ? '−' : '+' }}</span>
+        </button>
+        <div class="accordion-content" [class.open]="openDomaine === 3">
+          <p>
+            Nous établissons un état des lieux détaillé de paysage d'accueil du projet, relevons ses sensibilités et proposons d'accompagner les porteurs de projet dans la conception de leur aménagement, en adéquation avec les contraintes paysagères observées.
+          </p>
+          <div class="tags-wrapper">
+          <div class="tags-block">
+            <h4>Nos interventions</h4>
+            <div class="tags">
+              <span class="tag">Analyse paysagères multi-scalaire</span>
+              <span class="tag">Analyse patrimoniale et historique</span>
+              <span class="tag">Documents de cadrage</span>
+              <span class="tag">Perceptions visuelles, qualité du cadre de vie et sensibilités paysagères</span>
+              <span class="tag">Accompagnement à la conception des projets d'aménagements</span>
+              <span class="tag">Assistance à la maitrise d'œuvre</span>
+            </div>
+          </div>
+          <div class="tags-block">
+            <h4>Principaux livrables</h4>
+            <div class="tags tags-livrables">
+              <span class="tag tag-livrable">Etats initiaux paysagers et patrimoniaux et études d'impacts</span>
+              <span class="tag tag-livrable">Études paysagères à différentes échelles et pour différents types de projets</span>
+              <span class="tag tag-livrable">Etude de saturation visuelle (éolien)</span>
+              <span class="tag tag-livrable">Etude comparative des effets visuels des projets (photomontages, zones d'influence visuelle théorique) </span>
+              <span class="tag tag-livrable">Parti d'aménagement, palette végétale, palette de matériaux</span>
+              <span class="tag tag-livrable">Cartographies illustratives, plans, perspectives, croquis, coupes et profils</span>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header" (click)="toggleDomaine(4)" [class.active]="openDomaine === 4">
+          Agronomie & territoires agricoles
+          <span class="accordion-icon">{{ openDomaine === 4 ? '−' : '+' }}</span>
+        </button>
+        <div class="accordion-content" [class.open]="openDomaine === 4">
+          <p>
+            Nous évaluons les caractéristiques des territoires agricoles et la compatibilité des projets avec les activités et les fonctionnalités agricoles.
+          </p>
+          <div class="tags-wrapper">
+          <div class="tags-block">
+            <h4>Nos interventions</h4>
+            <div class="tags">
+              <span class="tag">Diagnostic des exploitations et usages agricoles</span>
+              <span class="tag">Analyse du potentiel agronomique des terrains</span>
+              <span class="tag">Études de compatibilité des projets avec les activités agricoles</span>
+              <span class="tag">Accompagnement des projets agrivoltaïques</span>
+              <span class="tag">Analyse des impacts agricoles</span>
+            </div>
+          </div>
+          <div class="tags-block">
+            <h4>Principaux livrables</h4>
+            <div class="tags tags-livrables">
+              <span class="tag tag-livrable">Études préalable agricole</span>
+              <span class="tag tag-livrable">Notices agricoles</span>
+              <span class="tag tag-livrable">Diagnostics agricoles</span>
+              <span class="tag tag-livrable">Études agronomiques</span>
+              <span class="tag tag-livrable">Études de compatibilité agricole</span>
+              <span class="tag tag-livrable">Plans de gestion agricole</span>
+              <span class="tag tag-livrable">Cartographies des enjeux agricoles</span>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header" (click)="toggleDomaine(5)" [class.active]="openDomaine === 5">
+          Sciences de l'Information Géographique (SIG) & cartographie
+          <span class="accordion-icon">{{ openDomaine === 5 ? '−' : '+' }}</span>
+        </button>
+        <div class="accordion-content" [class.open]="openDomaine === 5">
+          <p>
+            La géomatique constitue un outil transversal à nos expertises pour analyser, croiser et représenter les données territoriales et environnementales.
+          </p>
+          <div class="tags-wrapper">
+          <div class="tags-block">
+            <h4>Nos interventions</h4>
+            <div class="tags">
+              <span class="tag">Acquisition et traitement de données géographiques</span>
+              <span class="tag">Analyse spatiale des enjeux</span>
+              <span class="tag">Production cartographique</span>
+              <span class="tag">Mise en forme graphique des études</span>
+            </div>
+          </div>
+          <div class="tags-block">
+            <h4>Principaux livrables</h4>
+            <div class="tags tags-livrables">
+              <span class="tag tag-livrable">Cartographies</span>
+              <span class="tag tag-livrable">Illustrations techniques</span>
+              <span class="tag tag-livrable">Bases de données inventaires</span>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header" (click)="toggleDomaine(6)" [class.active]="openDomaine === 6">
+          Infographie & communication technique
+          <span class="accordion-icon">{{ openDomaine === 6 ? '−' : '+' }}</span>
+        </button>
+        <div class="accordion-content" [class.open]="openDomaine === 6">
+          <p>
+            Nous concevons des supports visuels permettant de présenter clairement les caractéristiques, les enjeux et les résultats des études.
+          </p>
+          <div class="tags-wrapper">
+          <div class="tags-block">
+            <h4>Nos interventions</h4>
+            <div class="tags">
+              <span class="tag">Création de supports de communication technique</span>
+            </div>
+          </div>
+          <div class="tags-block">
+            <h4>Principaux livrables</h4>
+            <div class="tags tags-livrables">
+              <span class="tag tag-livrable">Infographies et supports de présentation</span>
+              <span class="tag tag-livrable">Photomontages</span>
+              <span class="tag tag-livrable">Illustrations techniques</span>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 2 : PRESTATIONS À LA CARTE -->
+  <section class="prest-wrap prest-wrap-carte">
+    <h2>Des prestations à la carte, adaptées à chaque projet</h2>
+    <p class="carte-intro">
+      En complément de nos études complètes, nous proposons des prestations ciblées et modulaires. Elles permettent de mobiliser une ou plusieurs de nos expertises en fonction des besoins du projet, de son niveau d'avancement et des enjeux identifiés.
+    </p>
+
+    <div class="accordion">
+
+      <div class="accordion-item">
+        <button class="accordion-header" (click)="toggleCarte(0)" [class.active]="openCarte === 0">
+          Pré-diagnostic environnemental
+          <span class="accordion-icon">{{ openCarte === 0 ? '−' : '+' }}</span>
+        </button>
+        <div class="accordion-content" [class.open]="openCarte === 0">
+          <p>
+            Une première analyse, principalement fondée sur les données bibliographiques disponibles, permettant d'identifier les principaux enjeux d'un site avant le lancement d'études approfondies.
+          </p>
+          <div class="tags-block">
+            <h4>Prestations</h4>
+            <div class="tags tags-livrables">
+              <span class="tag tag-livrable">Rapport technique de pré-diagnostic, pouvant être complété par une visite de terrain lorsque nécessaire</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header" (click)="toggleCarte(1)" [class.active]="openCarte === 1">
+          Diagnostic environnemental de site
+          <span class="accordion-icon">{{ openCarte === 1 ? '−' : '+' }}</span>
+        </button>
+        <div class="accordion-content" [class.open]="openCarte === 1">
+          <p>
+            Une approche globale permettant d'identifier les principales contraintes et sensibilités environnementales d'un site dès les premières phases d'un projet.
+          </p>
+          <div class="tags-block">
+            <h4>Prestations</h4>
+            <div class="tags tags-livrables">
+              <span class="tag tag-livrable">Analyse des contraintes et sensibilités</span>
+              <span class="tag tag-livrable">Synthèse des enjeux environnementaux</span>
+              <span class="tag tag-livrable">Cartographies</span>
+              <span class="tag tag-livrable">Recommandations et aide à la décision</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header" (click)="toggleCarte(2)" [class.active]="openCarte === 2">
+          Dossier d'examen au cas par cas
+          <span class="accordion-icon">{{ openCarte === 2 ? '−' : '+' }}</span>
+        </button>
+        <div class="accordion-content" [class.open]="openCarte === 2">
+          <p>
+            Nous accompagnons les porteurs de projets dans la réalisation des dossiers d'examen au cas par cas prévus par la réglementation relative à l'évaluation environnementale.
+          </p>
+          <div class="tags-block">
+            <h4>Prestations</h4>
+            <div class="tags tags-livrables">
+              <span class="tag tag-livrable">Dossier d'examen au cas par cas présentant les caractéristiques du projet, son environnement et ses incidences potentielles</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header" (click)="toggleCarte(3)" [class.active]="openCarte === 3">
+          État initial environnemental
+          <span class="accordion-icon">{{ openCarte === 3 ? '−' : '+' }}</span>
+        </button>
+        <div class="accordion-content" [class.open]="openCarte === 3">
+          <p>
+            Nous réalisons des états initiaux permettant de caractériser l'environnement d'un site avant-projet et d'identifier les enjeux à prendre en compte dans la conception.
+          </p>
+          <div class="tags-block">
+            <h4>Prestations</h4>
+            <div class="tags tags-livrables">
+              <span class="tag tag-livrable">État initial environnemental intégrant les données bibliographiques, les investigations de terrain, l'analyse des enjeux et les cartographies associées</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header" (click)="toggleCarte(4)" [class.active]="openCarte === 4">
+          Analyse des impacts
+          <span class="accordion-icon">{{ openCarte === 4 ? '−' : '+' }}</span>
+        </button>
+        <div class="accordion-content" [class.open]="openCarte === 4">
+          <p>
+            Nous évaluons les effets potentiels d'un projet sur son environnement à partir des enjeux identifiés dans l'état initial.
+          </p>
+          <div class="tags-block">
+            <h4>Prestations</h4>
+            <div class="tags tags-livrables">
+              <span class="tag tag-livrable">Analyse des impacts et hiérarchisation des effets sur les différentes composantes environnementales</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header" (click)="toggleCarte(5)" [class.active]="openCarte === 5">
+          Séquence ERC
+          <span class="accordion-icon">{{ openCarte === 5 ? '−' : '+' }}</span>
+        </button>
+        <div class="accordion-content" [class.open]="openCarte === 5">
+          <p>
+            Éviter – Réduire – Compenser. Nous accompagnons les porteurs de projets dans la définition et la mise en œuvre de mesures visant à éviter, réduire et, lorsque nécessaire, compenser les incidences environnementales.
+          </p>
+          <div class="tags-block">
+            <h4>Prestations</h4>
+            <div class="tags tags-livrables">
+              <span class="tag tag-livrable">Mesures d'évitement et de réduction</span>
+              <span class="tag tag-livrable">Mesures compensatoires</span>
+              <span class="tag tag-livrable">Plans de gestion</span>
+              <span class="tag tag-livrable">Cartographies associées</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header" (click)="toggleCarte(6)" [class.active]="openCarte === 6">
+          Études réglementaires
+          <span class="accordion-icon">{{ openCarte === 6 ? '−' : '+' }}</span>
+        </button>
+        <div class="accordion-content" [class.open]="openCarte === 6">
+          <p>
+            Nous réalisons ou accompagnons la réalisation de différents dossiers réglementaires, en mobilisant les expertises nécessaires au regard des caractéristiques du projet.
+          </p>
+          <div class="tags-block">
+            <h4>Prestations</h4>
+            <div class="tags tags-livrables">
+              <span class="tag tag-livrable">Dossiers Loi sur l'Eau</span>
+              <span class="tag tag-livrable">Dossiers relatifs aux espèces protégées</span>
+              <span class="tag tag-livrable">Dossiers de dérogation pour destruction ou dérangement d'espèces</span>
+              <span class="tag tag-livrable">Accompagnement environnemental dans le cadre de l'évolution des documents d'urbanisme</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header" (click)="toggleCarte(7)" [class.active]="openCarte === 7">
+          Suivi environnemental de chantier
+          <span class="accordion-icon">{{ openCarte === 7 ? '−' : '+' }}</span>
+        </button>
+        <div class="accordion-content" [class.open]="openCarte === 7">
+          <p>
+            Nous accompagnons les projets pendant leur phase de travaux afin de veiller à la bonne prise en compte des engagements environnementaux et des mesures définies dans les études.
+          </p>
+          <div class="tags-block">
+            <h4>Prestations</h4>
+            <div class="tags tags-livrables">
+              <span class="tag tag-livrable">Comptes rendus de suivi</span>
+              <span class="tag tag-livrable">Bilans environnementaux</span>
+              <span class="tag tag-livrable">Rapports de conformité</span>
+              <span class="tag tag-livrable">Suivi de la mise en œuvre des mesures, travaux</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header" (click)="toggleCarte(8)" [class.active]="openCarte === 8">
+          Assistance à maîtrise d'ouvrage – AMO
+          <span class="accordion-icon">{{ openCarte === 8 ? '−' : '+' }}</span>
+        </button>
+        <div class="accordion-content" [class.open]="openCarte === 8">
+          <p>
+            Nous accompagnons les maîtres d'ouvrage dans leurs choix environnementaux, réglementaires et techniques, de la conception jusqu'aux phases opérationnelles.
+          </p>
+          <div class="tags-block">
+            <h4>Prestations</h4>
+            <div class="tags tags-livrables">
+              <span class="tag tag-livrable">Conseil et aide à la décision</span>
+              <span class="tag tag-livrable">Notes techniques</span>
+              <span class="tag tag-livrable">Accompagnement réglementaire</span>
+              <span class="tag tag-livrable">Études pré-opérationnelles</span>
+              <span class="tag tag-livrable">Contribution à la conception, de l'esquisse à l'avant-projet</span>
+              <span class="tag tag-livrable">Accompagnement et suivi de chantier</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header" (click)="toggleCarte(9)" [class.active]="openCarte === 9">
+          Qualité et fonctionnalités des sols
+          <span class="accordion-icon">{{ openCarte === 9 ? '−' : '+' }}</span>
+        </button>
+        <div class="accordion-content" [class.open]="openCarte === 9">
+          <p>
+            Nous caractérisons les sols agricoles et naturels afin d'évaluer leurs propriétés, leurs fonctionnalités et leur potentiel d'évolution.
+          </p>
+          <div class="tags-block">
+            <h4>Prestations</h4>
+            <div class="tags tags-livrables">
+              <span class="tag tag-livrable">Diagnostic de la qualité des sols</span>
+              <span class="tag tag-livrable">Analyse des fonctionnalités des sols</span>
+              <span class="tag tag-livrable">Diagnostic des sols agricoles et naturels</span>
+              <span class="tag tag-livrable">Étude du potentiel de renaturation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-header" (click)="toggleCarte(10)" [class.active]="openCarte === 10">
+          Suivi de mortalité des projets d'énergies renouvelables
+          <span class="accordion-icon">{{ openCarte === 10 ? '−' : '+' }}</span>
+        </button>
+        <div class="accordion-content" [class.open]="openCarte === 10">
+          <p>
+            Nous réalisons des suivis de mortalité afin d'évaluer les incidences des installations d'énergies renouvelables sur la faune et de suivre l'efficacité des mesures mises en place.
+          </p>
+          <div class="tags-block">
+            <h4>Prestations</h4>
+            <div class="tags tags-livrables">
+              <span class="tag tag-livrable">Analyse des résultats et rapport de suivi de mortalité</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>

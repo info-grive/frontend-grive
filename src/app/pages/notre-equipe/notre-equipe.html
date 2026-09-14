@@ -1,0 +1,48 @@
+<main class="page-container" id="notre-equipe">
+  <!-- En-tête de la page -->
+  <section class="page-header">
+    <h1 >Nos Expertises</h1>
+    <p class="page-subtitle">
+      Des compétences complémentaires au service de chaque projet.
+    </p>
+  </section>
+
+  <!-- Grille des 4 pôles -->
+  <section class="poles-grid">
+    <article *ngFor="let pole of poles" class="pole-card" [style.--pole-color]="pole.color">
+      <div class="pole-image">
+        <img [src]="pole.image" [alt]="pole.title">
+      </div>
+      <h2 class="pole-title">{{ pole.title }}</h2>
+      <p class="pole-description">{{ pole.description }}</p>
+      <a [routerLink]="pole.route" class="pole-link">
+        En savoir plus
+        <span class="arrow">→</span>
+      </a>
+    </article>
+  </section>
+
+  <section class="carousel-section">
+    <div class="carousel-container">
+      <div class="carousel-slide" [style.transform]="'translateX(-' + (currentSlide * 100) + '%)'">
+        <div class="slide-item"><img src="/20241009_144325.webp" alt="Photonaturaliste"></div>
+        <div class="slide-item"><img src="/media-21.webp" alt="Sol"></div>
+        <div class="slide-item"><img src="/media-31.webp" alt="paysage"></div>
+        <div class="slide-item"><img src="/media-10.webp" alt="autre"></div>
+      </div>
+    </div>
+    
+    <div class="carousel-dots">
+      <button 
+        *ngFor="let dot of [0,1,2,3]; let i = index" 
+        class="dot" 
+        [class.active]="currentSlide === i"
+        (click)="goToSlide(i)"
+        [attr.aria-label]="'Aller à la slide ' + (i + 1)">
+      </button>
+    </div>
+  </section>
+
+
+
+</main>

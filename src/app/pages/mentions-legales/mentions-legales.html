@@ -1,0 +1,148 @@
+<main class="page-container" id="mentions-legales">
+  <!-- En-tête -->
+  <section class="page-header">
+    <h1>Mentions Légales</h1>
+    <p class="page-subtitle">Informations légales et conditions d'utilisation du site</p>
+  </section>
+
+  <!-- Contenu -->
+  <section class="legal-content">
+    <!-- 1. ÉDITEUR DU SITE -->
+    <article class="legal-section">
+      <h2>1. Éditeur du site</h2>
+      <div class="info-block">
+        <p><strong>Raison sociale :</strong> {{ company.name }}</p>
+        <p><strong>Forme juridique :</strong> {{ company.legalForm }}</p>
+        <p><strong>Capital social :</strong> {{ company.capital }}</p>
+        <p><strong>SIRET :</strong> {{ company.siret }}</p>
+        <p><strong>RCS :</strong> {{ company.rcs }}</p>
+        <p><strong>N° TVA intracommunautaire :</strong> {{ company.tva }}</p>
+        <p><strong>Siège social :</strong><br>
+          {{ company.address }}<br>
+          {{ company.postalCode }} {{ company.city }}<br>
+          {{ company.country }}
+        </p>
+        <p><strong>Email :</strong> <a [href]="'mailto:' + company.email">{{ company.email }}</a></p>
+      </div>
+    </article>
+
+    <!-- 2. HÉBERGEMENT -->
+    <article class="legal-section">
+      <h2>2. Hébergement</h2>
+      <div class="info-block">
+        <p>Le site est hébergé par :</p>
+        <p><strong>{{ host.name }}</strong><br>
+          {{ host.address }}<br>
+          {{ host.postalCode }} {{ host.city }}<br>
+          {{ host.country }}<br>
+          Téléphone : {{ host.phone }}
+        </p>
+      </div>
+    </article>
+
+    <!-- 4. PROPRIÉTÉ INTELLECTUELLE -->
+    <article class="legal-section">
+      <h2>4. Propriété intellectuelle</h2>
+      <div class="info-block">
+        <p>
+          L'ensemble des éléments composant le site (textes, images, logos, graphismes, photographies, 
+          vidéos, sons, plans, marques, bases de données, etc.) ainsi que le site lui-même sont la 
+          propriété exclusive de {{ company.name }}, ou font l'objet d'une autorisation d'utilisation.
+        </p>
+        <p>
+          Toute reproduction, représentation, modification, publication, transmission, dénaturation, 
+          totale ou partielle du site ou de son contenu, par quelque procédé que ce soit, et sur 
+          quelque support que ce soit est interdite sans l'autorisation écrite préalable de {{ company.name }}.
+        </p>
+      </div>
+    </article>
+
+    <!-- 5. PROTECTION DES DONNÉES -->
+    <article class="legal-section">
+      <h2>5. Protection des données personnelles (RGPD)</h2>
+      <div class="info-block">
+        <p>
+          Conformément au Règlement Général sur la Protection des Données (RGPD) et à la loi 
+          Informatique et Libertés, vous disposez d'un droit d'accès, de rectification, 
+          d'effacement, de limitation, d'opposition et de portabilité de vos données personnelles.
+        </p>
+        <p>
+          <strong>Responsable du traitement :</strong> {{ company.name }}
+        </p>
+        <p>
+          Les seules données personnelles collectées sur ce site le sont via le formulaire de 
+          contact, à votre initiative, dans le seul but de traiter et répondre à votre demande. 
+          Ces données ne sont ni cédées ni vendues à des tiers.
+        </p>
+        <p>
+          Pour exercer vos droits, vous pouvez nous contacter à l'adresse : 
+          <a [href]="'mailto:' + company.email">{{ company.email }}</a>
+        </p>
+      </div>
+    </article>
+
+
+
+    <!-- 6. COOKIES ET DONNÉES DE NAVIGATION -->
+    <article class="legal-section">
+      <h2>6. Cookies et données de navigation</h2>
+      <div class="info-block">
+        <p>
+          Ce site n'utilise pas de cookies de tracking ou de profilage publicitaire.
+        </p>
+        <p>
+          Les seules données personnelles collectées le sont via le formulaire de contact, 
+          à votre initiative, dans le but de répondre à votre demande (voir section 5).
+        </p>
+      </div>
+    </article>
+
+    <!-- 7. RESPONSABILITÉ -->
+    <article class="legal-section">
+      <h2>7. Limitation de responsabilité</h2>
+      <div class="info-block">
+        <p>
+          {{ company.name }} s'efforce d'assurer l'exactitude et la mise à jour des informations 
+          diffusées sur ce site, dont elle se réserve le droit de corriger le contenu à tout moment 
+          et sans préavis.
+        </p>
+        <p>
+          Toutefois, {{ company.name }} ne peut garantir l'exactitude, la précision ou l'exhaustivité 
+          des informations mises à disposition sur ce site.
+        </p>
+        <p>
+          {{ company.name }} décline toute responsabilité :
+        </p>
+        <ul>
+          <li>Pour toute imprécision, inexactitude ou omission portant sur des informations disponibles sur le site</li>
+          <li>Pour tous dommages résultant d'une intrusion frauduleuse d'un tiers ayant entraîné une modification des informations mises à disposition sur le site</li>
+          <li>Et de manière générale, pour tous dommages, directs ou indirects, quelles qu'en soient les causes, origines, natures ou conséquences</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- 8. LOI APPLICABLE -->
+    <article class="legal-section">
+      <h2>8. Loi applicable et juridiction</h2>
+      <div class="info-block">
+        <p>
+          Les présentes mentions légales sont régies par le droit français. En cas de litige 
+          et à défaut d'accord amiable, le litige sera porté devant les tribunaux français 
+          conformément aux règles de compétence en vigueur.
+        </p>
+      </div>
+    </article>
+
+    <!-- DATE DE MISE À JOUR -->
+    <div class="update-date">
+      <p>Dernière mise à jour : {{ currentYear }}</p>
+    </div>
+
+    <!-- BOUTON RETOUR -->
+    <div class="back-button-container">
+      <a routerLink="/" class="back-button">
+        ← Retour à l'accueil
+      </a>
+    </div>
+  </section>
+</main>

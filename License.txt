@@ -1,0 +1,10 @@
+Copyright (c) 2025 Adrien Kahn
+Tous droits réservés.
+
+Le présent code source et l’ensemble des fichiers associés sont la propriété exclusive de l’auteur.
+
+Toute utilisation, copie, reproduction, modification ou distribution de ce projet, en tout ou en partie, sans autorisation écrite préalable, est strictement interdite.
+
+Ce projet est fourni à titre confidentiel et n’est pas destiné à une diffusion publique.
+
+Contact : adrien.kahn@example.com

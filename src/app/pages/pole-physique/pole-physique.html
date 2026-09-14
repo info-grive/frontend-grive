@@ -1,0 +1,79 @@
+<main class="page-container" id="pole-physique">
+  <div class="imageettexte pole-hero">
+    <img src="/DC4A2272.webp" alt="naturaliste">
+    <div class="pole-hero-overlay"></div>
+    <div class="pole-hero-content">
+      <h1>Nos expertises du milieu physique &amp; agronomique</h1>
+    </div>
+  </div>
+
+  <!-- Milieux physiques -->
+  <section class="bloc-vert">
+    <div class="content-section">
+      <div class="text-content">
+        <h2>Milieux physiques</h2>
+
+        <h3>Caractériser le fonctionnement physique du territoire</h3>
+        <p>
+          Nous caractérisons les composantes <strong>géologiques, pédologiques, hydrologiques</strong> et <strong>climatiques</strong> du site et leurs interactions. Les investigations de terrain et l’analyse des données disponibles permettent d’identifier les <strong>fonctionnalités des sols et de l’eau, les dynamiques hydrologiques et les contraintes physiques</strong> susceptibles d’influencer le projet.
+        </p>
+
+        <h3>Identifier les contraintes et les sensibilités du milieu physique</h3>
+        <p>
+          <strong>Nous qualifions les sensibilités hydrologiques, pédologiques, géologiques et climatiques</strong> du site, ainsi que les principaux <strong>aléas naturels</strong> : inondation, remontée de nappe, retrait-gonflement des argiles, mouvements de terrain ou événements extrêmes. Cette analyse permet de hiérarchiser les secteurs à enjeux et d’anticiper les incidences du projet.
+        </p>
+
+        <h3>Intégrer les caractéristiques du milieu physique dans le projet</h3>
+        <p>
+          Le croisement des données permet de formuler des <strong>préconisations d’implantation et de gestion des sols et de l’eau</strong>, adaptées aux caractéristiques du site. L’objectif est d’intégrer le fonctionnement du milieu physique dès la conception et de limiter les incidences du projet.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Agronomie -->
+  <section class="bloc-blancs">
+    <div class="content-section">
+      <div class="text-content">
+        <h2>Agronomie</h2>
+
+        <h3>Caractériser les potentialités et le fonctionnement des espaces agricoles</h3>
+        <p>
+          Les données <strong>bibliographiques, statistiques, cartographiques</strong>, les entretiens avec les exploitants et les observations de terrain permettent de caractériser le <strong>fonctionnement agricole</strong> du territoire et des parcelles concernées. L’analyse porte notamment sur les exploitations, les productions, les pratiques agricoles, la qualité des sols, les filières et les SIQO. Elle permet de qualifier la <strong>fonctionnalité agricole des parcelles et leur niveau de potentialité</strong>.
+        </p>
+
+        <h3>Identifier les contraintes et les enjeux agricoles</h3>
+        <p>
+          Cette analyse permet d’identifier et de hiérarchiser les <strong>enjeux agricoles</strong> au regard des caractéristiques des exploitations, des productions et des parcelles. Les impacts potentiels du projet sont évalués en termes de <strong>surfaces agricoles, de production, de fonctionnement des exploitations, de qualité des sols et de filières</strong>.
+        </p>
+
+        <h3>Intégrer les enjeux agricoles dans la conception du projet</h3>
+        <p>
+          L’analyse agronomique permet de formuler des <strong>recommandations d’implantation et de gestion des emprises</strong> afin de préserver les sols à potentiel élevé et le fonctionnement des exploitations. Elle contribue à définir les mesures d’<strong>évitement, de réduction et de compensation</strong>, ainsi qu’à alimenter, lorsque nécessaire, l’analyse de la <strong>compensation collective agricole</strong>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section carousel avec les 3 derniers articles -->
+  <section class="carousel-section">
+    <div class="carousel-container">
+      <div class="carousel-slide" [style.transform]="'translateX(-' + (currentSlide * 100) + '%)'">
+        <div class="slide-item"><img src="/pedologie.webp" alt="Photonaturaliste"></div>
+        <div class="slide-item"><img src="/carotte-sol-pedologie-1.webp" alt="Sol"></div>
+        <div class="slide-item"><img src="/carotte-sol-pedologie-2.webp" alt="paysage"></div>
+        <div class="slide-item"><img src="/prelevement-sol-parcelle.webp" alt="autre"></div>
+      </div>
+    </div>
+
+    <div class="carousel-dots">
+      <button
+        *ngFor="let dot of [0,1,2,3]; let i = index"
+        class="dot"
+        [class.active]="currentSlide === i"
+        (click)="goToSlide(i)"
+        [attr.aria-label]="'Aller à la slide ' + (i + 1)">
+      </button>
+    </div>
+  </section>
+</main>

@@ -1,0 +1,23 @@
+<button class="burger-menu" 
+        [class.active]="isOpen" 
+        (click)="toggleMenu()"
+        aria-label="Menu">
+  <span></span>
+  <span></span>
+  <span></span>
+</button>
+
+<nav class="mobile-nav" 
+     [class.active]="isOpen">
+  <button *ngFor="let item of menuItems"
+     class="nav-item"
+     [class.active]="item.active"
+     (click)="onMenuItemClick(item)">
+    {{ item.label }}
+  </button>
+</nav>
+
+<div class="overlay" 
+     *ngIf="isOpen" 
+     (click)="closeMenu()">
+</div>

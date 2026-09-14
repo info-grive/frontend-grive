@@ -1,0 +1,375 @@
+body {
+  font-family: 'Ubuntu', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: #fafaf8;
+  min-height: 100vh;
+  color: #2c2c2c;
+  line-height: 1.6;
+}
+
+.page-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+  padding-bottom: 100px;
+}
+
+/* EN-TÊTE */
+.page-header {
+  text-align: center;
+  padding: 3rem 2rem 2rem;
+  margin-bottom: 3rem;
+  border-bottom: 2px solid #e8e8e0;
+}
+
+.page-header h1 {
+  font-size: 2.8rem;
+  color: #2d5016;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  letter-spacing: -0.02em;
+}
+
+.page-subtitle {
+  font-size: 1.1rem;
+  color: #5a5a5a;
+  font-weight: 400;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* CONTENU LÉGAL */
+.legal-content {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 3rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e8e8e0;
+}
+
+/* SECTIONS */
+.legal-section {
+  margin-bottom: 3rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #e8e8e0;
+}
+
+.legal-section:last-of-type {
+  border-bottom: none;
+  margin-bottom: 2rem;
+}
+
+.legal-section h2 {
+  font-size: 1.6rem;
+  color: #2d5016;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.legal-section h2::before {
+  content: '';
+  width: 4px;
+  height: 1.6rem;
+  background: linear-gradient(135deg, #2d5016 0%, #6b8e23 100%);
+  border-radius: 2px;
+}
+
+/* BLOCS D'INFORMATION */
+.info-block {
+  background: #fafaf8;
+  padding: 2rem;
+  border-radius: 8px;
+  border-left: 4px solid #6b8e23;
+}
+
+.info-block p {
+  margin-bottom: 0.75rem;
+  color: #2c2c2c;
+  line-height: 1.7;
+}
+
+.info-block p:last-child {
+  margin-bottom: 0;
+}
+
+.info-block strong {
+  color: #2d5016;
+  font-weight: 600;
+}
+
+.info-block a {
+  color: #2d5016;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.info-block a:hover {
+  color: #6b8e23;
+  border-bottom-color: #6b8e23;
+}
+
+.info-block ul {
+  margin-left: 1.5rem;
+  margin-top: 1rem;
+}
+
+.info-block ul li {
+  margin-bottom: 0.5rem;
+  color: #2c2c2c;
+}
+
+/* SECTION DÉVELOPPEUR (MISE EN AVANT) */
+/* .highlight-section {
+  background: linear-gradient(135deg, #f0f5ed 0%, #fafaf8 100%);
+  padding: 2rem;
+  border-radius: 12px;
+  border: 2px solid #6b8e23;
+  box-shadow: 0 4px 12px rgba(107, 142, 35, 0.1);
+} */
+
+.highlight-section .info-block {
+  background: #ffffff;
+  border-left: 4px solid #2d5016;
+}
+
+.developer-block {
+  background: #ffffff !important;
+}
+
+.developer-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #e8e8e0;
+}
+
+.icon-code {
+  color: #2d5016;
+  flex-shrink: 0;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.7;
+    transform: scale(0.95);
+  }
+}
+
+.developer-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2d5016;
+  margin-bottom: 0.25rem !important;
+}
+
+.developer-role {
+  font-size: 1rem;
+  color: #6b8e23;
+  font-weight: 500;
+  margin-bottom: 0 !important;
+}
+
+.developer-info {
+  margin-bottom: 2rem;
+}
+
+.linkedin-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: #2d5016;
+  color: #ffffff !important;
+  border-radius: 6px;
+  text-decoration: none !important;
+  border: none !important;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.linkedin-link:hover {
+  background: #6b8e23;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(45, 80, 22, 0.3);
+}
+
+.linkedin-link svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* NOTICE COPYRIGHT */
+.copyright-notice {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #fff8e1 0%, #fffef7 100%);
+  border-radius: 8px;
+  border-left: 4px solid #ff9800;
+}
+
+.copyright-notice p {
+  margin-bottom: 1rem;
+}
+
+.copyright-notice p:last-child {
+  margin-bottom: 0;
+}
+
+.copyright-notice strong {
+  color: #d84315;
+}
+
+.copyright-detail {
+  font-size: 0.95rem;
+  color: #5a5a5a;
+  font-style: italic;
+}
+
+/* DATE DE MISE À JOUR */
+.update-date {
+  text-align: center;
+  padding: 1.5rem 0;
+  margin: 2rem 0;
+  border-top: 1px solid #e8e8e0;
+}
+
+.update-date p {
+  color: #5a5a5a;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+/* BOUTON RETOUR */
+.back-button-container {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.back-button {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background: #2d5016;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(45, 80, 22, 0.2);
+}
+
+.back-button:hover {
+  background: #6b8e23;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(45, 80, 22, 0.3);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .page-container {
+    padding: 1rem;
+  }
+
+  .page-header {
+    padding: 2rem 1rem 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .page-header h1 {
+    font-size: 2rem;
+  }
+
+  .page-subtitle {
+    font-size: 1rem;
+  }
+
+  .legal-content {
+    padding: 2rem 1.5rem;
+  }
+
+  .legal-section h2 {
+    font-size: 1.3rem;
+  }
+
+  .info-block {
+    padding: 1.5rem;
+  }
+
+  .highlight-section {
+    padding: 1.5rem;
+  }
+
+  .developer-header {
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .developer-name {
+    font-size: 1.3rem;
+  }
+
+  .linkedin-link {
+    font-size: 0.9rem;
+    padding: 0.5rem 0.875rem;
+  }
+
+}
+
+@media (max-width: 480px) {
+  .page-header h1 {
+    font-size: 1.7rem;
+  }
+
+  .legal-content {
+    padding: 1.5rem 1rem;
+  }
+
+  .legal-section h2 {
+    font-size: 1.2rem;
+  }
+
+  .info-block {
+    padding: 1rem;
+  }
+
+  .back-button {
+    width: 100%;
+    text-align: center;
+  }
+  .tools-list {
+    font-size: 1.5rem;
+  }
+}
+@media (min-width: 2000px) {
+
+
+
+  .page-header h1 {
+    font-size: 3rem;
+  }
+
+  .legal-content {
+    font-size: 2rem;
+  }
+
+  .legal-section h2  {
+    font-size: 2rem;
+  }
+  .info-block {
+    font-size: 1.5rem;
+  }
+    .tools-list {
+    font-size: 1.5rem;
+  }
+
+}

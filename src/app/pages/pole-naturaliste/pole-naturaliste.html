@@ -1,0 +1,75 @@
+<main class="page-container" id="pole-naturaliste">
+  <div class="imageettexte nat-hero">
+    <img src="Amarylis_PERMINGEAT (Lauzun).webp" alt="naturaliste">
+    <div class="nat-hero-overlay"></div>
+    <div class="nat-hero-content">
+      <h1>Nos expertises naturalistes</h1>
+    </div>
+  </div>
+
+  <!-- Étape 1 : blanc -->
+  <section class="bloc-blancs">
+    <div class="content-section">
+      <div class="text-content">
+        <div class="nat-step">
+          <h3>Caractériser les écosystèmes et les dynamiques écologiques du territoire</h3>
+          <p>
+            Nous cherchons à établir une connaissance précise de la biodiversité et du fonctionnement écologique du territoire en caractérisant les habitats et les différents groupes taxonomiques : flore et habitats, avifaune, mammifères et chiroptères, amphibiens et reptiles, entomofaune. Nos investigations de terrain, adaptées aux caractéristiques du site et aux périodes d'activité des espèces, permettent de qualifier les milieux, les cortèges d'espèces et les fonctionnalités écologiques du territoire.
+          </p>
+          <img src="/connaitre.webp" alt="Schéma Connaître" class="nat-schema-image">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Étape 2 : vert -->
+  <section class="bloc-vert">
+    <div class="content-section">
+      <div class="text-content">
+        <div class="nat-step">
+          <h3>Hiérarchiser les enjeux et les sensibilités écologiques</h3>
+          <p>
+            Nous identifions et hiérarchisons les enjeux écologiques associés aux espèces, aux habitats et aux continuités écologiques. Le croisement des données bibliographiques et des observations de terrain permet de caractériser les espèces et habitats à enjeux, d'identifier les corridors et habitats relais et de spatialiser les secteurs présentant les plus fortes sensibilités.
+          </p>
+          <img src="/comprendre.webp" alt="Schéma Comprendre" class="nat-schema-image">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Étape 3 : blanc -->
+  <section class="bloc-blancs">
+    <div class="content-section">
+      <div class="text-content">
+        <div class="nat-step nat-step-last">
+          <h3>Intégrer les enjeux écologiques dans la conception du projet</h3>
+          <p>
+            L'analyse des enjeux et des sensibilités permet de formuler des préconisations adaptées aux caractéristiques écologiques du site. Elles visent à préserver les habitats, les espèces et les continuités écologiques, tout en intégrant les contraintes du projet. Cette approche permet d'accompagner le porteur de projet dans la mise en œuvre de la séquence éviter, réduire et, lorsque nécessaire, compenser, jusqu'aux démarches réglementaires associées.
+          </p>
+          <img src="/agir.webp" alt="Schéma Agir" class="nat-schema-image">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="carousel-section">
+    <div class="carousel-container">
+      <div class="carousel-slide" [style.transform]="'translateX(-' + (currentSlide * 100) + '%)'">
+        <div class="slide-item"><img src="/jeune_chevreuil_d'Europe3_PERMINGEAT.webp" alt="Photonaturaliste"></div>
+        <div class="slide-item"><img src="/Média.webp" alt="Sol"></div>
+        <div class="slide-item"><img src="/Sympétrum sanguin_PERMINGEAT (Lauzun).webp" alt="paysage"></div>
+        <div class="slide-item"><img src="/Martin_pecheur_PERMINGEAT.webp" alt="autre"></div>
+      </div>
+    </div>
+
+    <div class="carousel-dots">
+      <button
+        *ngFor="let dot of [0,1,2,3]; let i = index"
+        class="dot"
+        [class.active]="currentSlide === i"
+        (click)="goToSlide(i)"
+        [attr.aria-label]="'Aller à la slide ' + (i + 1)">
+      </button>
+    </div>
+  </section>
+</main>

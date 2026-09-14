@@ -1,0 +1,86 @@
+<main class="container" id="accueil">
+    <div class="blockvert hero-block">
+    <div class="image-placeholder">
+        <img src="/grive_accueil.webp" fetchpriority="high" alt="Grive">
+    </div>
+
+<audio #monSon src="/tempogrive.mp3"></audio>
+    <div class="text-content" >
+        <h1 class="hero-title">Accompagner et sécuriser la conformité et l’intégration environnementale de vos projets d’aménagement est au cœur de nos métiers.</h1>
+
+        <h2 class="hero-subtitle">Qui sommes-nous ?</h2>
+        <p class="responsive-body">
+            GRIVE Environnement est un bureau d'études pluridisciplinaire, qui accompagne les porteurs de projets publics et privés dans la prise en compte des enjeux environnementaux (biodiversité, paysage, pédologie, socio-économie).
+        </p>
+
+        <p class="tagline-badge">ÉTUDES ENVIRONNEMENTALES <span class="tagline-dot">·</span> CONSEIL <span class="tagline-dot">·</span> CONCEPTION <span class="tagline-dot">·</span> FAISABILITÉ</p>
+    </div>
+    </div>
+
+    <div class="carte-section">
+        <div class="carte-actions-container">
+            <div class="carte-actions-image-wrap">
+                <div class="carte-actions-image-inner">
+                    <img src="/carte_actions.webp" alt="Carte de nos interventions en France" class="carte-actions-image">
+                </div>
+            </div>
+            <div class="carte-actions-content">
+                <h2 class="carte-actions-title">Une expertise déployée partout en France</h2>
+                <p class="carte-actions-text">
+                    <strong>GRIVE ENVIRONNEMENT</strong> accompagne porteurs de projets, collectivités et acteurs du territoire dans la prise en compte des <strong>enjeux environnementaux</strong>. Grâce à une <strong>équipe mobilisable sur tout le territoire métropolitain</strong>, nous adaptons notre expertise aux spécificités de chaque territoire et de chaque projet.
+                </p>
+                <a routerLink="/contact" class="btn-doré">
+                    Nous contacter →
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="blockvert expertises-section">
+        <p class="expertises-intro">Des compétences complémentaires au service de chaque projet</p>
+
+        <div class="expertises-preview">
+            <a routerLink="/pole-naturaliste" class="expertise-card">
+                <div class="expertise-image">
+                    <img src="Mésange charbonnière.webp" width="476" height="170" alt="Expertise naturaliste">
+                </div>
+                <span class="expertise-label">Naturaliste</span>
+            </a>
+            <a routerLink="/pole-physique" class="expertise-card">
+                <div class="expertise-image">
+                    <img src="/DC3A2322-Panorama.webp" alt="Expertise milieu physique">
+                </div>
+                <span class="expertise-label">Milieu physique & agronomique</span>
+            </a>
+            <a routerLink="/pole-SIG" class="expertise-card">
+                <div class="expertise-image">
+                    <img src="Entête.webp" alt="Expertise SIG">
+                </div>
+                <span class="expertise-label">Cartographie</span>
+            </a>
+            <a routerLink="/pole-paysage" class="expertise-card">
+                <div class="expertise-image">
+                    <img src="DC4A0297.webp" alt="Expertise paysagère">
+                </div>
+                <span class="expertise-label">Paysagère & patrimoniale</span>
+            </a>
+            <a routerLink="/pole-humain" class="expertise-card">
+                <div class="expertise-image">
+                    <img src="/2A6A4116.webp" alt="Expertise socio-économique">
+                </div>
+                <span class="expertise-label">Socio-économique</span>
+            </a>
+        </div>
+
+        <div class="cta-expertises">
+            <a routerLink="/notre-equipe" class="btn-doré">
+                Découvrir nos expertises →
+            </a>
+        </div>
+    </div>
+</main>
+<app-notre-equipe class="pageEquipe" id="notre-equipe"></app-notre-equipe>
+<app-notre-demarche class="pageDemarche" id="notre-demarche"></app-notre-demarche>
+<app-nos-ref class="pageRef" id="nos-ref"></app-nos-ref>
+<app-nos-prestations class="pagePrestations" id="nos-prestations"></app-nos-prestations>
+<app-contact class="pageContact" id="contact"></app-contact>

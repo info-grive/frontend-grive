@@ -1,0 +1,257 @@
+<section class="intro-section">
+  <div class="imageettexte pole-hero">
+    <img src="/DC4A1365.webp" fetchpriority="high" alt="Photonaturaliste">
+    <div class="pole-hero-overlay"></div>
+    <div class="pole-hero-content">
+      <h1>Contactez Grive environnement</h1>
+    </div>
+  </div>
+</section>
+
+<main class="page-container" id="contact">
+  <br><br>
+
+  <!-- Choix du parcours -->
+  <section class="choice-section">
+    <div class="choice-card">
+      <h2>Vous avez un projet ?</h2>
+      <p>Échangeons sur votre projet et vos besoins.</p>
+      <button type="button" class="choice-button" (click)="showForm('contact')" [class.active]="activeForm === 'contact'">
+        Nous contacter
+      </button>
+    </div>
+
+    <div class="choice-card">
+      <h2>Vous souhaitez nous rejoindre ?</h2>
+      <p>Envie de mettre vos compétences au service des projets de Grive Environnement ? Adressez-nous votre candidature spontanée.</p>
+      <button type="button" class="choice-button" (click)="showForm('recrutement')" [class.active]="activeForm === 'recrutement'">
+        Nous rejoindre
+      </button>
+    </div>
+  </section>
+
+  <!-- FORMULAIRE CONTACT -->
+  <section class="form-section" *ngIf="activeForm === 'contact'">
+    <form class="contact-form" (ngSubmit)="onSubmit(contactFormEl)" #contactForm="ngForm" #contactFormEl>
+
+      <!-- Ligne 1 : Nom et Prénom -->
+      <div class="form-row">
+        <div class="form-group">
+          <label for="lastName">Nom <span class="required">*</span></label>
+          <input
+            type="text"
+            id="lastName"
+            name="lastName"
+            [(ngModel)]="formData.lastName"
+            required
+            class="form-input">
+        </div>
+
+        <div class="form-group">
+          <label for="firstName">Prénom <span class="required">*</span></label>
+          <input
+            type="text"
+            id="firstName"
+            name="firstName"
+            [(ngModel)]="formData.firstName"
+            required
+            class="form-input">
+        </div>
+      </div>
+
+      <!-- Ligne 2 : Email et Téléphone -->
+      <div class="form-row">
+        <div class="form-group">
+          <label for="email">E-mail <span class="required">*</span></label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            [(ngModel)]="formData.email"
+            required
+            email
+            class="form-input">
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Téléphone</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            [(ngModel)]="formData.phone"
+            class="form-input">
+        </div>
+      </div>
+
+      <!-- Ligne 3 : Société et Localisation -->
+      <div class="form-row">
+        <div class="form-group">
+          <label for="societe">Société / organisme <span class="required">*</span></label>
+          <input
+            type="text"
+            id="societe"
+            name="societe"
+            [(ngModel)]="formData.societe"
+            required
+            class="form-input">
+        </div>
+
+        <div class="form-group">
+          <label for="localisation">Localisation du projet (commune / département)</label>
+          <input
+            type="text"
+            id="localisation"
+            name="localisation"
+            [(ngModel)]="formData.localisation"
+            class="form-input">
+        </div>
+      </div>
+
+      <!-- Objet -->
+      <div class="form-group full-width">
+        <label for="subject">Objet de la demande <span class="required">*</span></label>
+        <input
+          type="text"
+          id="subject"
+          name="subject"
+          [(ngModel)]="formData.subject"
+          required
+          class="form-input">
+      </div>
+
+      <!-- Message -->
+      <div class="form-group full-width">
+        <label for="message">Message <span class="required">*</span></label>
+        <textarea
+          id="message"
+          name="message"
+          [(ngModel)]="formData.message"
+          required
+          rows="10"
+          class="form-textarea"></textarea>
+      </div>
+
+      <!-- Pièces jointes -->
+      <div class="form-group full-width">
+        <label for="contactFiles">Pièces jointes (facultatif)</label>
+        <input type="file" id="contactFiles" name="contactFiles" multiple (change)="onContactFilesSelected($event)" class="form-file">
+        <p class="file-hint">2 fichiers maximum – 5 Mo maximum au total.<br>Types autorisés : PDF, DOC/DOCX, XLS/XLSX, JPG/PNG.</p>
+        <p class="file-error" *ngIf="contactFileError">{{ contactFileError }}</p>
+      </div>
+
+      <p class="rgpd-note">Grive Environnement traite vos données pour répondre à votre demande. Les champs marqués d'un astérisque sont obligatoires.</p>
+
+      <!-- Bouton d'envoi -->
+      <div class="form-actions">
+        <button
+          type="submit"
+          class="submit-button"
+          [disabled]="!contactForm.valid || isSubmitting || !!contactFileError">
+          {{ isSubmitting ? 'Envoi en cours...' : 'Envoyer' }}
+        </button>
+      </div>
+
+      <div *ngIf="submitMessage" class="submit-message" [class.success]="submitSuccess" [class.error]="!submitSuccess">
+        {{ submitMessage }}
+      </div>
+    </form>
+  </section>
+
+  <!-- FORMULAIRE RECRUTEMENT -->
+  <section class="form-section" *ngIf="activeForm === 'recrutement'">
+    <form class="contact-form" (ngSubmit)="onSubmitRecruitment(recruitmentFormEl)" #recruitmentForm="ngForm" #recruitmentFormEl>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="rLastName">Nom <span class="required">*</span></label>
+          <input
+            type="text"
+            id="rLastName"
+            name="rLastName"
+            [(ngModel)]="recruitmentData.lastName"
+            required
+            class="form-input">
+        </div>
+
+        <div class="form-group">
+          <label for="rFirstName">Prénom <span class="required">*</span></label>
+          <input
+            type="text"
+            id="rFirstName"
+            name="rFirstName"
+            [(ngModel)]="recruitmentData.firstName"
+            required
+            class="form-input">
+        </div>
+      </div>
+
+      <div class="form-group full-width">
+        <label for="rEmail">E-mail <span class="required">*</span></label>
+        <input
+          type="email"
+          id="rEmail"
+          name="rEmail"
+          [(ngModel)]="recruitmentData.email"
+          required
+          email
+          class="form-input">
+      </div>
+
+      <div class="form-group full-width">
+        <label for="domaine">Métier / domaine recherché <span class="required">*</span></label>
+        <input
+          type="text"
+          id="domaine"
+          name="domaine"
+          [(ngModel)]="recruitmentData.domaine"
+          required
+          class="form-input">
+      </div>
+
+      <div class="form-group full-width">
+        <label for="rMessage">Message</label>
+        <textarea
+          id="rMessage"
+          name="rMessage"
+          [(ngModel)]="recruitmentData.message"
+          rows="8"
+          class="form-textarea"></textarea>
+      </div>
+
+      <div class="form-group full-width">
+        <label for="cv">CV <span class="required">*</span></label>
+        <input type="file" id="cv" name="cv" (change)="onCvSelected($event)" class="form-file">
+      </div>
+
+      <div class="form-group full-width">
+        <label for="coverLetter">Lettre de motivation ou autre document</label>
+        <input type="file" id="coverLetter" name="coverLetter" (change)="onCoverLetterSelected($event)" class="form-file">
+        <p class="file-hint">2 fichiers maximum – 5 Mo maximum au total.<br>Types autorisés : PDF, DOC, DOCX.</p>
+        <p class="file-error" *ngIf="recruitmentFileError">{{ recruitmentFileError }}</p>
+      </div>
+
+      <p class="rgpd-note">Grive Environnement traite les informations et documents transmis afin d'étudier votre candidature. Les champs marqués d'un astérisque sont obligatoires.</p>
+
+      <div class="form-group full-width consent-group">
+        <label class="checkbox-label">
+          <input type="checkbox" name="consent" [(ngModel)]="recruitmentConsent">
+          Je consens à ce que Grive Environnement conserve mon dossier de candidature pendant une durée maximale de deux ans à compter de notre dernier contact afin de pouvoir me recontacter pour de futures opportunités. Je peux retirer mon consentement à tout moment.
+        </label>
+      </div>
+
+      <div class="form-actions">
+        <button
+          type="submit"
+          class="submit-button"
+          [disabled]="!recruitmentForm.valid || !cvFile || isSubmittingRecruitment || !!recruitmentFileError">
+          {{ isSubmittingRecruitment ? 'Envoi en cours...' : 'Envoyer' }}
+        </button>
+      </div>
+
+      <div *ngIf="recruitmentSubmitMessage" class="submit-message" [class.success]="recruitmentSubmitSuccess" [class.error]="!recruitmentSubmitSuccess">
+        {{ recruitmentSubmitMessage }}
+      </div>
+    </form>
+  </section>
+</main>

@@ -1,0 +1,114 @@
+<main class="page-container" id="pole-SIG">
+  <div class="imageettexte pole-hero">
+    <img src="Entête.webp" alt="naturaliste">
+    <div class="pole-hero-overlay"></div>
+    <div class="pole-hero-content">
+      <h1>Nos expertises cartographiques</h1>
+    </div>
+  </div>
+
+  <!-- Contenu principal -->
+  <section class="bloc-vert">
+    <div class="content-section">
+      <div class="text-content">
+        <h2>La cartographie au cœur de nos études</h2>
+        <p>
+          Chez GRIVE Environnement, la cartographie est au cœur de nos études : elle transforme les données de terrain en véritables outils pour comprendre, analyser et visualiser les enjeux environnementaux d’un territoire. De la collecte à la restitution des données, notre pôle cartographique accompagne chaque projet à travers des méthodes et des outils spécifiques, pour produire des analyses fiables et des supports précis, lisibles et adaptés aux besoins de nos clients et partenaires.
+        </p>
+
+        <img src="/schema_sig.png" alt="Schéma du processus SIG" class="pole-schema-image">
+      </div>
+    </div>
+  </section>
+
+  <section class="bloc-blancs">
+    <div class="content-section">
+      <div class="text-content process-steps">
+
+        <div class="process-step">
+          <span class="process-number">01</span>
+          <div class="process-body">
+            <h3>Une vision complète, dès le départ</h3>
+            <p>
+              En amont de chaque projet, nous réalisons une <strong>analyse bibliographique approfondie</strong>, croisant des <strong>milliers d’observations</strong> existantes avec les <strong>données réglementaires</strong> en vigueur. Cette première étape permet de dresser un état des lieux du site et de son environnement, d’identifier les principaux <strong>enjeux </strong> et d’obtenir une <strong>vision globale</strong> du territoire afin d’anticiper au plus tôt les éventuels <strong>points de vigilance</strong>.
+            </p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <span class="process-number">02</span>
+          <div class="process-body">
+            <h3>Une collecte terrain exhaustive</h3>
+            <p>
+              Sur le terrain, nos équipes s’appuient sur un <strong>outil de collecte développé sur mesure</strong>, pensé pour répondre précisément aux <strong>besoins</strong> de nos <strong>études</strong>. Les observations sont directement <strong>géolocalisées</strong> et <strong>documentées</strong> sur site, garantissant la <strong>précision</strong> et la <strong>fiabilité</strong> des relevés.
+            </p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <span class="process-number">03</span>
+          <div class="process-body">
+            <h3>Une donnée vérifiée, à chaque étape</h3>
+            <p>
+              Après chaque passage sur le terrain, les <strong>données collectées</strong> font l’objet d’un <strong>contrôle rigoureux</strong>. Elles sont successivement <strong>vérifiées</strong> par nos <strong>cartographes</strong>, nos <strong>naturalistes</strong> et nos <strong>responsables de pôle</strong> afin d’assurer leur <strong>cohérence</strong> et leur <strong>fiabilité </strong>avant toute exploitation.
+            </p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <span class="process-number">04</span>
+          <div class="process-body">
+            <h3>Une base de données sécurisée</h3>
+            <p>
+              Une fois validées, les <strong>données</strong> sont <strong>centralisées</strong> au sein d’une <strong>base de données sécurisée et confidentielle</strong>. Cette organisation garantit leur structuration, leur traçabilité et leur disponibilité tout au long du projet.
+            </p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <span class="process-number">05</span>
+          <div class="process-body">
+            <h3>Des enjeux calculés au plus juste</h3>
+            <p>
+              Les <strong>données</strong> sont ensuite <strong>analysées</strong> et <strong>croisées</strong> avec les différentes <strong>informations environnementales</strong> et <strong>réglementaires</strong> du <strong>territoire</strong>. Grâce à des <strong>traitements SIG standardisés et automatisés</strong>, nous pouvons <strong>qualifier</strong> et <strong>spatialiser</strong> précisément les <strong>enjeux</strong>. Ces derniers sont ensuite <strong>vérifiés</strong> et <strong>validés</strong> par les responsables de chaque groupe taxonomique, afin de garantir la <strong>cohérence</strong> et la <strong>fiabilité</strong> des analyses.
+            </p>
+          </div>
+        </div>
+
+        <div class="process-step process-step-last">
+          <span class="process-number">06</span>
+          <div class="process-body">
+            <h3>Des cartes claires et professionnelles</h3>
+            <p>
+              Les <strong>résultats</strong> sont enfin traduits en <strong>supports cartographiques</strong> adaptés aux <strong>objectifs</strong> de chaque <strong>étude</strong>. Une attention particulière est portée à la lisibilité, à la hiérarchisation de l’information et à la qualité graphique des rendus. Notre équipe associe ainsi <strong>expertise SIG</strong> et <strong>compétences en design cartographique</strong> pour produire des <strong>cartes</strong> à la fois <strong>précises</strong>, <strong>compréhensibles</strong> et <strong>soignées</strong>.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Section carousel avec les 3 derniers articles -->
+  <section class="carousel-section">
+    <div class="carousel-container">
+      <div class="carousel-slide" [style.transform]="'translateX(-' + (currentSlide * 100) + '%)'">
+        <div class="slide-item"><img src="/Bassins_versants_3D.webp" alt="Photonaturaliste"></div>
+        <div class="slide-item"><img src="/CHI_rectangle.webp" alt="Photonaturaliste"></div>
+        <div class="slide-item"><img src="/graphiques.webp" alt="Sol"></div>
+        <div class="slide-item"><img src="/hab_rectangle.webp" alt="paysage"></div>
+        <div class="slide-item"><img src="/zh_rectangle.webp" alt="autre"></div>
+      </div>
+    </div>
+
+    <div class="carousel-dots">
+      <button
+        *ngFor="let dot of [0,1,2,3,4]; let i = index"
+        class="dot"
+        [class.active]="currentSlide === i"
+        (click)="goToSlide(i)"
+        [attr.aria-label]="'Aller à la slide ' + (i + 1)">
+      </button>
+    </div>
+  </section>
+</main>
